@@ -17,7 +17,7 @@ Accepted at MICAD 2026 (7th International Conference on Medical Imaging and Comp
 |---|---|
 | [adni-mci-ad-prediction](https://github.com/Sobia7590/adni-mci-ad-prediction) | Censoring-safe, multimodal MCI-to-AD conversion prediction on ADNI (n=473), with bootstrap CIs and multiplicity-corrected APOE4 interaction testing |
 | [LGA-Net](https://github.com/Sobia7590/LGA-Net) | Dual-branch CNN-Transformer with a lesion-guided attention gate for diabetic retinopathy grading; QWK 0.905 on APTOS 2019 |
-| [mri-report-generation-agent](https://github.com/Sobia7590/mri-report-generation-agent) | Agentic pipeline (Observe → Analyze → Report → Verify) for brain MRI report generation, built on Claude and the BraTS 2020 dataset |
+| [An Agentic Multimodal Pipeline for Brain MRI Report Generation with Built-In Hallucination Screening](https://github.com/Sobia7590/mri-report-generation-agent) | Agentic pipeline (Observe → Analyze → Report → Verify) for brain MRI report generation, built on Claude and the BraTS 2020 dataset |
 
 ## Skills
 
